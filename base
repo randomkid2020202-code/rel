@@ -1,0 +1,23 @@
+<title>Emerald Retro Electronic Library</title>
+<style>
+.section1 { background-color: red; color: white; padding: 20px; margin: 20px auto; width: 80%; border: 2px solid black; box-sizing: border-box; }
+.section2 { background-color: green; color: white; padding: 20px; margin: 20px auto; width: 80%; border: 2px solid black; box-sizing: border-box; }
+.section3 { background-color: blue; color: white; padding: 20px; margin: 20px auto; width: 80%; border: 2px solid black; box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f0f0f0; }
+</style>
+<div class="section1">
+<h1>Experience The Classics & The Obscure</h1>
+<p>Welcome to REL, Emerald High School's Library!</p>
+</div>
+<div class="section2">
+<h2>About REL</h2>
+<p>REL, or the Retro Electronic Library, has a wide variety of books, from manga to bibliographies, and more! We also have many games to play here!</p>
+</div>
+<div class="section3">
+<h3>News and Announcements</h3>
+<ul>
+  <li><strong>Book Club:</strong> The Scholastic Book Fair is coming to Emerald High School! Join us for a day of literary fun.</li>
+  <li><strong>ARC Tutoring:</strong> ARC Tutoring is from 3:25 PM to 5 PM.</li>
+  <li><strong>
+</ul>
+</div>
